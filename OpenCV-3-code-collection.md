@@ -4,6 +4,6 @@ Here is a link to tutorials that accompany this code:
  
 [https://www.youtube.com/watch?v=Q6NkiY9fylw&list=PLpV2_Uaul7v_i88gZRwIwPgNGpakZnOhs](https://www.youtube.com/watch?v=Q6NkiY9fylw&list=PLpV2_Uaul7v_i88gZRwIwPgNGpakZnOhs)  
 
-Please contact Tony if you have suggestions for items to add.  tonymuilenburg [at] gmail.
+Please contact Tony if you have suggestions for items to add: tonymuilenburg [at] gmail.
 
 ![](http://web.cecs.pdx.edu/~muilenta/index.14.jpg)
